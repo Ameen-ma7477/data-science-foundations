@@ -26,7 +26,7 @@ This folder contains my classifier script. It depends on the `tools/email_prepro
 3. From that `naive_bayes` folder, run:
 
 ```powershell
-python .\\nb_author_id.py
+python .\nb_author_id.py
 ```
 
 ## What I learned
